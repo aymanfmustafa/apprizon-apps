@@ -43,11 +43,15 @@
 
 <p><strong>Web search.</strong> When you turn on "Search the web" for a message, the provider you picked searches the web for it, itself or through a search company it works with, under its own terms. The app receives the pages it found and shows them as sources.</p>
 
+<p><strong>Web search with a service you choose.</strong> For a model whose provider has no search of its own, you can set up a search service yourself: Tavily (<a href="https://www.tavily.com/privacy">privacy policy</a>), Exa (<a href="https://exa.ai/privacy-policy">privacy policy</a>), or a SearXNG server of your own, at the address you type. While search is on, the app sends that service the words to search for, with your key for it: the words the model chose, which come from your conversation, or your message itself for a model that can't choose. The pages it finds are sent to the model with your message and shown as sources. The service receives, processes and may keep what it is sent under its own terms, which are between you and that service. When you set one up, the app tests it with one search for the word "weather".</p>
+
+<p><strong>Tools.</strong> You can connect tool servers of your own choosing (servers that use the Model Context Protocol) by typing their address and, if a server asks for one, a key. Connecting asks the server for its name and its list of tools. While Tools is on in a conversation, the app tells the model which tools those servers offer; when the model asks to use one, the app sends that server what the model wrote for the tool, which can include parts of your conversation, and sends the server's answer back to the model. A tool that the server does not mark as only reading waits for you to allow it, unless you chose "Always allow this" for it. A tool server receives, processes and may keep what it is sent under the terms of whoever runs it, which are between you and them. If you give a key for a plain <code>http://</code> address on the internet, the app warns you that it would travel unencrypted.</p>
+
 <p><strong>Memory and saved instructions.</strong> What you save in Memory and your saved instructions are stored on your phone and, while "Use memory in chats" is on, sent with each message to the provider of that chat. "Suggest from chats" is off until you turn it on; when on, the app sends your recent messages to a model that chat already uses, with your key, to suggest things to remember, and nothing is saved until you choose "Remember".</p>
 
 <p><strong>Second opinion.</strong> When you ask for a second opinion on a passage, the app sends your question, the whole answer and the passage to the model you pick, through a provider you have set up, with your key. Its note is kept on your phone with the conversation and is not sent with later messages.</p>
 
-<p><strong>Your API keys.</strong> Keys are encrypted on your phone with a key held in Android's secure keystore, and stored only on this phone. They are never backed up. A key is sent only to the provider it belongs to, with each request to that provider.</p>
+<p><strong>Your API keys.</strong> Keys are encrypted on your phone with a key held in Android's secure keystore, and stored only on this phone. They are never backed up. A key is sent only to the provider, search service or tool server it belongs to, with each request to it.</p>
 
 <p><strong>Connect OpenRouter.</strong> If you choose to sign in with OpenRouter, the app opens OpenRouter's own sign-in page in a browser tab. You sign in with OpenRouter, not with us, and OpenRouter's privacy policy applies. OpenRouter then gives the app a key on your OpenRouter account, which is stored like a pasted key. The app and OpenRouter exchange a one-time code to do this; nothing else about you passes through the app.</p>
 
@@ -71,7 +75,7 @@
 
 <p>Contact: <a href="mailto:apprizon@gmail.com">apprizon@gmail.com</a></p>
 
-<p class="meta">Last updated: 9 December 2026</p>
+<p class="meta">Last updated: 18 December 2026</p>
 </main>
 </body>
 </html>

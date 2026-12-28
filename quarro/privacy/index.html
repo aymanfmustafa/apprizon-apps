@@ -19,13 +19,13 @@
 
 <p>Quarro (Rock Identifier: Quarro, com.apprizon.rockid) identifies rocks, minerals, crystals and fossils from photos. It is an Android app published by Apprizon LLC. It has no account and no ads.</p>
 
-<p><strong>Your photos.</strong> When you tap Identify, the photos you chose (up to three, shrunk to 768 pixels) are sent over an encrypted connection to our server, which passes them to an AI model to identify the find and sends the answer back. Our server does not store your photos. The model is run by Anthropic (Claude); if it is unavailable, by OpenAI or Meta. Under their API terms these providers don't use the photos to train their models; they may keep requests for a limited time (up to 30 days at Anthropic and OpenAI) to prevent abuse, or longer where the law requires it or a request is flagged. Their privacy policies apply to that. Please photograph the stone, not people.</p>
+<p><strong>Your photos.</strong> When you tap Identify, the photos you chose (up to three, shrunk to 768 pixels) are sent over an encrypted connection to our server, which passes them to an AI model to identify the find and sends the answer back. Our server does not store your photos. It holds the answer for up to ten minutes, so that a lost connection doesn't cost you a second identification. If you tell the app which stone it is, or open an older find after buying the unlock, the app sends that name and the find's photo the same way, to get the facts about it. The model is run by Anthropic (Claude); if it is unavailable, by OpenAI or Meta. Under their API terms these providers don't use the photos to train their models; they may keep requests for a limited time (up to 30 days at Anthropic and OpenAI) to prevent abuse, or longer where the law requires it or a request is flagged. Their privacy policies apply to that. Please photograph the stone, not people.</p>
 
-<p><strong>What our server keeps.</strong> To count the free identifications per day, the app sends its Android ID (an identifier Android gives each app on your phone). The server keeps only a one-way code made from it, with the day's count, and deletes both after two days. If you buy the unlock, the app sends Google Play's purchase token so the server can confirm the purchase with Google; the server keeps a one-way code of the token and whether it is owned. It also records the language of the answer and daily totals of identifications and costs, with nothing that identifies you. Like any web service, the server's host (Google Cloud) logs technical request data, such as your IP address and the time, for up to 30 days.</p>
+<p><strong>What our server keeps.</strong> To count the free identifications per day, the app sends its Android ID (an identifier Android gives each app on your phone). The server keeps only a one-way code made from it, with the day's count and a random number for your last try (so a repeat after a lost connection isn't counted twice), and deletes them after two days. If you buy the unlock, the app sends Google Play's purchase token so the server can confirm the purchase with Google; the server keeps a one-way code of the token and whether it is owned. It also records the language of the answer and daily totals: identifications, costs, photos without a stone, and how often people said an answer was right or wrong or picked another stone. Nothing in those totals identifies you. Like any web service, the server's host (Google Cloud) logs technical request data, such as your IP address and the time, for up to 30 days.</p>
 
 <p><strong>Reports.</strong> If you report an answer as wrong or harmful, the app sends the answer's text, your reason and the language. No photo is sent. Reports are kept for six months to improve the app and then deleted.</p>
 
-<p><strong>What stays on your phone.</strong> Your collection (photos, answers and dates), the places of your finds if you turn that on, and your settings are stored on your phone only. If Android's backup is turned on, Android may copy them to your own Google account; you control that in Android's settings. Spreadsheets you export go only where you send them.</p>
+<p><strong>What stays on your phone.</strong> Your collection (photos, answers, dates, and the places and notes you write), the map positions of your finds if you turn that on, and your settings are stored on your phone only. If Android's backup is turned on, Android may copy them to your own Google account; you control that in Android's settings. Spreadsheets and pictures you share go only where you send them. A shared picture shows the place you wrote for the find, never its map position.</p>
 
 <p><strong>Location.</strong> Quarro asks for your location only if you turn on "Save where I find them". The place of each find is then saved with it in your collection on your phone. It is never sent to our server.</p>
 
@@ -43,7 +43,7 @@
 
 <p>Contact: <a href="mailto:apprizon@gmail.com">apprizon@gmail.com</a></p>
 
-<p class="meta">Last updated: 9 December 2026</p>
+<p class="meta">Last updated: 29 December 2026</p>
 </main>
 </body>
 </html>

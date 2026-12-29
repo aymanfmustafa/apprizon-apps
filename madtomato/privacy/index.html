@@ -19,7 +19,9 @@
 
 <p>Mad Tomato (com.apprizon.madtomato) plans a week of meals and a shopping list to fit a household's food budget. It is an Android app published by Apprizon LLC. It has no account and no ads.</p>
 
-<p><strong>Your household.</strong> When you plan a week or swap a meal, the app sends your household's details over an encrypted connection to our server: how many adults and children, diet, allergies, foods you won't eat, the country and the store you shop in, your budget, the days and meals to plan, the language, and, if you use them, your favorite meals and your own recipes. The server passes them to an AI model to write the plan, checks the plan against your allergies and diet, and sends it back. Our server does not store your household or your plans. The model is run by OpenAI; if it is unavailable, by Anthropic (Claude). Under their API terms these providers don't use the requests to train their models; they may keep requests for a limited time (up to 30 days) to prevent abuse, or longer where the law requires it or a request is flagged. Their privacy policies apply to that. Allergies and diet are used only to plan meals.</p>
+<p><strong>Your household.</strong> When you plan a week or swap a meal, the app sends your household's details over an encrypted connection to our server: how many adults and children, diet, allergies, foods you won't eat, the country and the store you shop in, your budget, the days and meals to plan, the language, the dishes of the last weeks, so that new ones come, and, if you use them, foods you want to use up, your favorite meals and your own recipes. The server passes them to an AI model to write the plan, checks the plan against your allergies and diet, and sends it back. Our server does not store your household or your plans. It holds a finished answer in memory for about ten minutes, so that a lost connection doesn't cost you your week, and then drops it. The model is run by OpenAI; if it is unavailable, by Anthropic (Claude). Under their API terms these providers don't use the requests to train their models; they may keep requests for a limited time (up to 30 days) to prevent abuse, or longer where the law requires it or a request is flagged. Their privacy policies apply to that. Allergies and diet are used only to plan meals.</p>
+
+<p><strong>Recipes from a link.</strong> If you paste a recipe's link or share its page with the app, your phone opens that page once, as a browser would, and takes the recipe from it. The site sees a normal visit; we see nothing. The recipe is then one of your own recipes.</p>
 
 <p><strong>Pictures of the dishes.</strong> When our server plans a dish, it notes the dish's name and what goes in it, and nothing about who it is for. The first time a phone shows that dish, an AI model run by Meta draws a picture of it from that note alone. We keep the picture, and everyone who gets the same dish sees the same one. Your own recipes get no picture and no note.</p>
 
@@ -27,7 +29,7 @@
 
 <p><strong>What our server keeps.</strong> To count free and paid plans, the app sends its Android ID (an identifier Android gives each app on your phone). The server keeps only a one-way code made from it, with the number of plans and swaps used: for the free week, about 13 months; for weekly counts, nine days; for questions to a store, two days. If you buy the yearly plan, the app sends Google Play's purchase token so the server can confirm the purchase with Google. The server keeps a one-way code of it with the week's count, and with Google's answer: whether it is valid, whether it is in its free days, and when they or the paid year end. That answer is deleted about 13 months after you last used the app. Like any web service, the server's host (Google Cloud) logs technical request data, such as your IP address and the time, for up to 30 days.</p>
 
-<p><strong>The reminder.</strong> Before the yearly plan charges you, the app shows one notification, if you allow it. Your phone makes it. To be sure that the plan is still running, the app first asks Google Play and our server.</p>
+<p><strong>Notifications.</strong> If you allow them, the app tells you when a week is ready, when it is over, and before the yearly plan charges you. Your phone makes them all. To be sure that the yearly plan is still running, the app first asks Google Play and our server.</p>
 
 <p><strong>Reports.</strong> If you report a recipe, the app sends that recipe, your reason and the language. Nothing else about your household is sent. Reports are kept for six months to improve the app and then deleted.</p>
 
@@ -35,7 +37,7 @@
 
 <p><strong>Purchases.</strong> The yearly plan's payment and its renewals are handled by Google Play, and you can cancel there at any time. We receive no payment details. Google's privacy policy applies to Google Play.</p>
 
-<p><strong>Permissions.</strong> Internet, Google Play billing, notifications for the reminder, and what Android needs to keep the reminder while your phone sleeps or restarts. The app does not use the advertising ID and has no analytics or crash-reporting service.</p>
+<p><strong>Permissions.</strong> Internet, Google Play billing, notifications, what Android needs to keep them while your phone sleeps or restarts, and setting a timer in your phone's clock when you tap one in a recipe. The app does not use the advertising ID and has no analytics or crash-reporting service.</p>
 
 <p><strong>Deleting your data.</strong> Clear your household and weeks by uninstalling the app or clearing its storage in Android's settings. That does not cancel the yearly plan: cancel it in Google Play. To ask us to delete a report or a count sooner, write to the address below.</p>
 
@@ -43,7 +45,7 @@
 
 <p><strong>Changes.</strong> If this policy changes, the new version will be posted on this page with a new date.</p>
 
-<p class="meta">Contact: apprizon@gmail.com<br>Last updated: 24 December 2026</p>
+<p class="meta">Contact: apprizon@gmail.com<br>Last updated: 29 December 2026</p>
 </main>
 </body>
 </html>
